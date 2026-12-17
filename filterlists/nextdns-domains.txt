@@ -5,7 +5,7 @@
 # Format: domain list
 # Version: 20261217
 # Entries: 91,636
-# Updated: Thu, 17 Dec 26 00:49:49
+# Updated: Thu, 17 Dec 26 22:42:41
 # RAW: https://touhidur.xyz/filterlists/nextdns-domains.txt
 # --------------------------------------------------------------------------------------------------------
 0.0.0.0.creative.hpyrdr.com
