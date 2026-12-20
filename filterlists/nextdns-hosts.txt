@@ -3,9 +3,9 @@
 # Description: Parsed Mirror for
 #              https://raw.githubusercontent.com/nextdns/blocklists/refs/heads/main/blocklists/nextdns-recommended.json
 # Format: hosts
-# Version: 20261219
+# Version: 20261220
 # Entries: 92,856
-# Updated: Sat, 19 Dec 26 21:58:11
+# Updated: Sun, 20 Dec 26 22:13:21
 # RAW: https://touhidur.xyz/filterlists/nextdns-hosts.txt
 # --------------------------------------------------------------------------------------------------------
 
